@@ -17,19 +17,19 @@ Using **Tableau dashboards**, we explore long-term warming, hot days, and tropic
 
 1️⃣ **Trends Over Time**  
 *Average afternoon & night temps per summer*  
-👉 *(screenshot here)*  
+👉 ![Weather Schema](schemas/Trends Over Time.png)
 
 2️⃣ **Hot Days & Tropical Nights**  
 *Counts of ≥30 °C afternoons & ≥20 °C nights*  
-👉 *(screenshot here)*  
+👉 ![Weather Schema](schemas/Hot Days & Tropical Nights.png)
 
 3️⃣ **Heatmap Calendar**  
 *Daily temps visualized as a heatmap*  
-👉 *(screenshot here)*  
+👉 ![Weather Schema](schemas/Heatmap Calendarpng)
 
 4️⃣ **City Comparison**  
-*Side-by-side metrics for 3 cities*  
-👉 *(screenshot here)*  
+*Side-by-side metrics for 3 cities reveals cities with bigger day-night swings*  
+👉 ![Weather Schema](schemas/City Comparison.png)
 
 🔗 **Full Story on Tableau Public** → *(add link here)*  
 
