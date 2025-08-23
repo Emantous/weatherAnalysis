@@ -42,30 +42,61 @@ Using **Tableau dashboards**, we explore long-term warming, hot days, and tropic
 
 ## 📌 Insights
 
-### 1️⃣ Increasing Hot Days
-- The **number of days with afternoon temperatures ≥ 30 °C** has steadily increased since the 1980s.  
-- Some cities now experience **twice as many hot days per summer** compared to 1980–1990.
+### 1. **Average DTR-C (Diurnal Temperature Range) Comparison**
 
-### 2️⃣ Warming Nights
-- **Night temperatures have risen faster than afternoon temperatures**, reducing nighttime relief.  
-- Leads to **more tropical nights (≥ 20 °C)**, affecting sleep, health, and energy use.
+- **Tokyo** has the **highest average DTR-C (~4.4°C)**, indicating a larger difference between day and night temperatures.
+- **Delhi** and **Shanghai** have similar DTR-C values (~3.6–3.7°C), suggesting more consistent temperatures between day and night.
 
-### 3️⃣ More Frequent Heatwaves
-- **Consecutive hot days** are getting longer, showing **increased heatwave frequency**.  
-- Larger cities show stronger **urban heat island effects**.
+**Insight:** 
+> Tokyo experiences greater temperature fluctuations daily compared to the other cities, which may affect comfort levels and energy usage (e.g., heating/cooling).
 
-### 4️⃣ Seasonal Shifts
-- **June is warming faster** in some cities, indicating the **summer season is starting earlier**.  
-- Impacts agriculture, tourism, and energy demand.
+---
 
-### 5️⃣ Temperature Extremes
-- Occurrences of **afternoons ≥ 35 °C** are becoming more common.  
-- Nights staying above 25 °C are more frequent, **reducing recovery periods** for humans and ecosystems.
+### 2. **Number of Hot Days + Tropical Nights Over Time**
 
-### 6️⃣ Day-Night Temperature Range
-- **Smaller daily temperature ranges** over decades indicate **warmer nights**, even if afternoons stay roughly the same.  
-- Cities with the largest decreases in range are likely **most affected by climate change**.
+- **Delhi** maintains consistently **high numbers** across all years (~140–165 days).
+- **Shanghai** shows a **rising trend**, with values spiking in **2025 (~138 days)**.
+- **Tokyo** also shows an **increase**, reaching **~129 days in 2025**, up from very low values (~10 days) in 1985.
 
-### 7️⃣ City Comparisons
-- Some cities heat up faster than others in both day and night temperatures.  
-- Differences highlight **local climate trends** and **urbanization effects**.
+**Insight:**
+> Both Shanghai and Tokyo have experienced a **dramatic rise** in extreme heat events in recent decades, possibly due to climate change, while Delhi has consistently had high counts.
+
+---
+
+### 3. **Long-Term Trends in Average Afternoon and Night Temperatures**
+
+### Afternoon Temperatures:
+- **Delhi** leads with the highest average afternoon temperatures (~33–34°C).
+- **Shanghai** has seen a **steady rise**, surpassing **30°C in recent years**.
+- **Tokyo** shows a similar trend, now averaging just under 30°C.
+
+### Night Temperatures:
+- **Delhi** remains warmest at night (~29–30°C), with modest fluctuation.
+- **Shanghai** and **Tokyo** have both seen increases:
+  - **Tokyo:** From ~22°C (1980s) to **~26°C (2025)**
+  - **Shanghai:** From ~24.5°C to **~27.5°C**
+
+**Insight:**
+> All three cities are experiencing **warming trends**, especially at night, reducing nighttime cooling and increasing heat stress.
+
+---
+
+### 4. **Average Temperature Heatmap (Afternoon Temperatures)**
+
+- The hottest average afternoons are concentrated in **August**, followed by **July**.
+- **June** has more variability with some cooler days.
+- The **heat consistently intensifies** through the summer months, peaking in late July and August.
+
+**Insight:**
+> Urban populations in these cities face **peak thermal stress in August**, aligning with public health and infrastructure planning needs.
+
+---
+
+## Summary of Key Takeaways:
+
+- **Tokyo** has the **highest diurnal variation** in temperature.
+- **Delhi** maintains **high heat stress levels year-round**, while **Shanghai** and **Tokyo** are **catching up**.
+- All cities show **warming trends** both during the day and night, with **notable acceleration post-2000**.
+- **Extreme heat days** are increasing, especially in **Shanghai** and **Tokyo**, suggesting growing urgency for **climate adaptation strategies**.
+
+---
