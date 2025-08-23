@@ -25,7 +25,7 @@ Using **Tableau dashboards**, we explore long-term warming, hot days, and tropic
 
 3️⃣ **Heatmap Calendar**  
 *Daily temps visualized as a heatmap*  
-👉 ![Weather Schema](schemas/Heatmap_Calendarpng)
+👉 ![Weather Schema](schemas/Heatmap_Calendar.png)
 
 4️⃣ **City Comparison**  
 *Side-by-side metrics for 3 cities reveals cities with bigger day-night swings*  
